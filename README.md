@@ -1,3 +1,5 @@
+[![龚睿阳 · Ruiyang Gong — Chemistry, Education, Code](banner.png)](https://gonggry.github.io/)
+
 [个人网站 · Portfolio](https://gonggry.github.io/)　/　[WeChat Lens](https://github.com/gonggry/wechat-lens)　/　[ORCID](https://orcid.org/0009-0003-6762-3683)
 
 我学化学，也写代码。最喜欢做的事，是把实验里的一列数据、课堂上的一个问题，变成能亲手试一试的工具。
