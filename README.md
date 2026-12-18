@@ -8,6 +8,8 @@ I study chemistry and build interactive tools for learning and data exploration.
 
 ## 最近在做 · WeChat Lens
 
+从在电脑上读取自己账号的加密微信聊天记录，到生成一份能离线打开的交互网页，整个过程都可以在本机完成。
+
 **和朋友约好一起看的那部电影，叫什么来着？** 我做的 WeChat Lens 可以把你导出的微信聊天记录变成一个能离线保存的网页。搜「电影」找回对话片段，或从日历、词云和联系人关系图看看那段时间大家都在聊什么。
 
 [体验虚构对话](https://gonggry.github.io/lens/)　·　[用自己的聊天做网页](https://github.com/gonggry/wechat-lens/blob/main/docs/guide.md)　·　[阅读源码](https://github.com/gonggry/wechat-lens)
