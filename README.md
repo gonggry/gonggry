@@ -37,8 +37,8 @@ I study chemistry and build interactive tools for learning and data exploration.
 - **[AI Quiz Arena](https://github.com/gonggry/ai-quiz-arena)**　组织课堂竞答和团队训练，让两队用同一套题、同一只时钟，赛后比较得分与用时。实例为浙江省人工智能竞赛（AI+信息素养专项赛）极速对抗模拟系统。
 - **配镜助手**　将镜架和镜片放在一起比较，按整副预算筛选。
   [组合选购与预算比较 · Eyewear Assistant ↗](https://github.com/gonggry/eyewear-assistant)
-- **人工智能素养学习平台**　为分项练习和限时模拟考试设计不同的学习流程。
-  [课程学习与测评平台 · AI Literacy Lab ↗](https://github.com/gonggry/ai-literacy-lab)　以人工智能素养为例，支持导入题库、安排班级考试、分析成绩和错题复习。
+- **人工智能素养学习与测试平台**　为分项练习和限时模拟考试设计不同的学习流程。
+  [浙江师范大学 · AI Literacy Lab ↗](https://github.com/gonggry/ai-literacy-lab)　以浙江师范大学人工智能素养课程为实例，支持分章学习、安排班级考试、分析成绩和错题复习。
 - **萌宠格斗场**　探索浏览器里的触屏操作、对战与练习体验。
   [Paw Fighters ↗](https://github.com/gonggry/pet-fighters-3d)　从触屏输入、动作判定到多人房间同步，展示浏览器实时对战的实现。
 
